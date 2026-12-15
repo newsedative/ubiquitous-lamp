@@ -1,0 +1,18 @@
+{
+  "answer.csv": {
+    "requests": 31038,
+    "items": 310373,
+    "bytes": 4154643,
+    "earlier_messages_checked": true,
+    "short": [
+      [
+        "r_-1980410388_484156558",
+        "946722132 385579855 -2002566217"
+      ]
+    ]
+  },
+  "byte_identical_to_release": true,
+  "command": "bash reproduce.sh",
+  "python": "3.12.16",
+  "compiler": "g++ 14.2.0"
+}
